@@ -80,7 +80,7 @@ export const PORTFOLIO_DATA = {
     visionEyebrow: 'LATAR BELAKANG BISNIS & SALES',
     visionText:
       'Sebelum fokus ke pengembangan web, saya mengurus bisnis fashion Ohio (2019–2023) dan bekerja sebagai sales di PT Infonet Mitra Sejati (2023–2024) dengan target penjualan hingga Rp200 juta per bulan. Pengalaman itu membiasakan saya bekerja berbasis target, memikirkan manfaat bagi pengguna, serta aktif berbagi ilmu sebagai pemateri.',
-    aboutPhoto: asset('elibrarya-handover.jpg'),
+    aboutPhoto: asset('elibrarya-handover-hd.jpg'),
     aboutCaption: 'SERAH TERIMA E-LIBRARYA · MTS AL-FALAH KLENDER',
     dinoSpeech: '"Dari bisnis & sales ke full stack web!"',
     contactPhoto: asset('rafal-portrait.jpg'),
