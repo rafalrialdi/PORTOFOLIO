@@ -8,8 +8,11 @@
   background-color: var(--paper);
   background-image: var(--paper-grid);
   background-size: 20px 20px;
-  display: grid;
-  place-items: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
   overflow: hidden;
   transition: opacity 0.35s ease, visibility 0.35s ease;
 }
@@ -123,7 +126,12 @@
 @media (max-width: 767px) {
   .preloader-dino-wrap {
     position: static;
-    margin-bottom: -0.25rem;
+    margin-bottom: 0;
+  }
+
+  .preloader-cluster {
+    width: 130px;
+    height: auto;
   }
 }
 
