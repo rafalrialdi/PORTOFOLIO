@@ -64,6 +64,8 @@ export interface ContactLink {
   variant: 'green' | 'blue' | 'social';
 }
 
+const asset = (file: string) => `${import.meta.env.BASE_URL}assets/${file}`;
+
 export const PORTFOLIO_DATA = {
   profile: {
     name: 'Rafal Rialdi',
@@ -71,17 +73,17 @@ export const PORTFOLIO_DATA = {
     tagline: 'Saya membangun web yang cepat, rapi, dan benar-benar dipakai.',
     heroBio:
       'Mahasiswa semester 5 Universitas Pamulang dengan latar belakang bisnis dan sales, sehingga saya memahami kebutuhan pengguna dan bisnis, bukan hanya kodenya.',
-    heroPhoto: '/assets/pemateri-mts.jpg',
+    heroPhoto: asset('pemateri-mts.jpg'),
     heroCaption: 'UNPAM SEMESTER 5 · BERBASIS TARGET & DAMPAK PENGGUNA',
     aboutBio:
       'Halo, saya Rafal Rialdi, mahasiswa semester 5 di Universitas Pamulang. Saya mengerjakan frontend, backend, sampai deployment, dan terbiasa membangun aplikasi nyata dengan REST API dan autentikasi JWT — dari sistem absensi QR dengan validasi GPS sampai perpustakaan digital untuk sekolah.',
     visionEyebrow: 'LATAR BELAKANG BISNIS & SALES',
     visionText:
       'Sebelum fokus ke pengembangan web, saya mengurus bisnis fashion Ohio (2019–2023) dan bekerja sebagai sales di PT Infonet Mitra Sejati (2023–2024) dengan target penjualan hingga Rp200 juta per bulan. Pengalaman itu membiasakan saya bekerja berbasis target, memikirkan manfaat bagi pengguna, serta aktif berbagi ilmu sebagai pemateri.',
-    aboutPhoto: '/assets/elibrarya-handover.jpg',
+    aboutPhoto: asset('elibrarya-handover.jpg'),
     aboutCaption: 'SERAH TERIMA E-LIBRARYA · MTS AL-FALAH KLENDER',
     dinoSpeech: '"Dari bisnis & sales ke full stack web!"',
-    contactPhoto: '/assets/rafal-portrait.jpg',
+    contactPhoto: asset('rafal-portrait.jpg'),
   },
 
   navItems: [
@@ -180,7 +182,7 @@ export const PORTFOLIO_DATA = {
       badge: 'LIB',
       role: 'FULL STACK DEVELOPER · PROJECT NYATA SEKOLAH',
       title: 'E-Librarya MTs Al-Falah',
-      image: '/assets/demo-elibrarya.jpg',
+      image: asset('demo-elibrarya.jpg'),
       description:
         'Sistem perpustakaan digital untuk MTs Al-Falah Klender (katalog, pencarian buku, manajemen anggota & peminjaman) dengan Vanilla JS ringan & REST API JWT.',
       stack: 'JavaScript · Express · REST API · JWT · MySQL',
@@ -272,7 +274,7 @@ export const PORTFOLIO_DATA = {
       color: '#34a853',
       highlight: true,
       credentialId: 'EAA15BABC6C7',
-      image: '/assets/cert-hackerrank-sql.png',
+      image: asset('cert-hackerrank-sql.png'),
     },
     {
       num: '02',
@@ -282,7 +284,7 @@ export const PORTFOLIO_DATA = {
       badgeText: 'SEP 2026 · LIHAT',
       color: '#2464e8',
       credentialId: 'CC-KEAQAKTS',
-      image: '/assets/cert-sololearn-js.jpg',
+      image: asset('cert-sololearn-js.jpg'),
     },
     {
       num: '03',
@@ -292,7 +294,7 @@ export const PORTFOLIO_DATA = {
       badgeText: 'NOV 2026 · LIHAT',
       color: '#ea4335',
       credentialId: '345371/UIX/LM/10/2039',
-      image: '/assets/cert-myskill-figma.jpg',
+      image: asset('cert-myskill-figma.jpg'),
     },
     {
       num: '04',
@@ -302,7 +304,7 @@ export const PORTFOLIO_DATA = {
       badgeText: 'OKT 2026 · LIHAT',
       color: '#172d43',
       credentialId: 'CCSE-261026-01-1-00004',
-      image: '/assets/cert-revou-se.png',
+      image: asset('cert-revou-se.png'),
     },
     {
       num: '05',
@@ -313,7 +315,7 @@ export const PORTFOLIO_DATA = {
       color: '#fbbc05',
       textColor: '#172d43',
       credentialId: '355582/WEB/LM/11/2026',
-      image: '/assets/cert-myskill-fe.jpg',
+      image: asset('cert-myskill-fe.jpg'),
     },
   ] as CertificateItem[],
 
