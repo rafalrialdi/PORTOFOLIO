@@ -41,9 +41,13 @@ export function ProjectsSection() {
 
         <div className="levels featured-levels" data-enter={enterState}>
           {featured.map((project, idx) => (
-            <article
+            <a
               key={project.title}
+              href={project.github}
+              target="_blank"
+              rel="noopener noreferrer"
               className={`level-card ${idx === 0 ? 'is-featured-first' : ''}`}
+              aria-label={`Buka repository GitHub ${project.title}`}
               style={{
                 ['--card-accent' as string]: project.accent,
                 ['--k' as string]: idx,
@@ -73,25 +77,24 @@ export function ProjectsSection() {
                 <h3 className="level-title">{project.title}</h3>
                 <p className="level-desc">{project.description}</p>
                 <p className="level-stack">{project.stack}</p>
-                <a
-                  href={project.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="level-link"
-                >
+                <span className="level-link">
                   <span>{project.github.replace('https://', '')}</span>
                   <ArrowUpRight size={14} />
-                </a>
+                </span>
               </div>
-            </article>
+            </a>
           ))}
         </div>
 
         <div className="more-levels">
           {more.map((project) => (
-            <article
+            <a
               key={project.title}
+              href={project.github}
+              target="_blank"
+              rel="noopener noreferrer"
               className="compact-level-card"
+              aria-label={`Buka repository GitHub ${project.title}`}
               style={{ ['--card-accent' as string]: project.accent }}
             >
               <span
@@ -109,16 +112,11 @@ export function ProjectsSection() {
               <p className="level-stack" style={{ color: 'var(--ink)' }}>
                 {project.stack}
               </p>
-              <a
-                href={project.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="level-link"
-              >
+              <span className="level-link">
                 <span>{project.github.replace('https://', '')}</span>
                 <ArrowUpRight size={14} />
-              </a>
-            </article>
+              </span>
+            </a>
           ))}
         </div>
       </div>

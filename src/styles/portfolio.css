@@ -1200,9 +1200,16 @@
   padding-bottom: 2px;
 }
 
-.level-link:hover {
+.level-link:hover,
+.level-card:hover .level-link,
+.compact-level-card:hover .level-link {
   color: var(--blue);
   border-color: var(--blue);
+}
+
+.level-card,
+.compact-level-card {
+  cursor: pointer;
 }
 
 .more-levels {
