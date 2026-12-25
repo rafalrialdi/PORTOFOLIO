@@ -146,7 +146,7 @@ export const PORTFOLIO_DATA = {
     { category: 'DATABASE', items: 'MySQL · Aiven · Supabase · DBeaver', color: '#34a853' },
     { category: 'DEPLOYMENT & INFRA', items: 'Docker · Vercel · Render · Railway · GitHub Pages', color: '#ea4335' },
     { category: 'VERSION CONTROL & CI/CD', items: 'Git · GitHub · GitHub Actions', color: '#ea4335' },
-    { category: 'EDITOR & WORKFLOW AI', items: 'VS Code · Antigravity · OpenCode · 9router', color: '#172d43' },
+    { category: 'EDITOR & WORKFLOW AI', items: 'VS Code · Antigravity · OpenCode · 9router · n8n', color: '#172d43' },
     { category: 'DESAIN UI/UX', items: 'Figma · Figcraft · Google Stitch', color: '#172d43' },
   ] as ToolCategory[],
 
